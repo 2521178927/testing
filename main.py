@@ -6,6 +6,4 @@ def factorial_sequence(n=20):
         sequence.append(fact)
     return sequence
 
-# Example usage:
-if __name__ == "__main__":
-    print(factorial_sequence())
+print(factorial_sequence())
